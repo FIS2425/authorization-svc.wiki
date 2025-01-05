@@ -1,0 +1,20 @@
+¡Bienvenido a la wiki del microservicio **Authorization Service**! Este microservicio forma parte del proyecto CloudMedix, un sistema cloud diseñado para la gestión de consultoría médica. A continuación, encontrarás toda la información necesaria para comprender, desarrollar y mantener este microservicio.
+
+# Descomposición en microservicios
+
+| Nombre del Microservicio     | Puerto | Descripción                                                     | Pareja asociada                         |
+|------------------------------|--------|-----------------------------------------------------------------|-----------------------------------------|
+| Auth Service                | 3001   | Servicio de autenticación y gestión de sesiones.               | **Antonio Rodríguez y Álvaro González** [Enlace al microservicio](https://github.com/FIS2425/authorization-svc)  |
+| Payment Service             | 3003   | Servicio de procesamiento de pagos.                            | María García y Manuel Sánchez           |
+| Alert Service               | 3004   | Servicio de notificación y alertas.                            | Carlos Baquero y Aitor Rodríguez        |
+| Clinical History Service    | 3005   | Servicio de gestión del historial clínico de pacientes.        | Daniel Arriaza y Rafael González        |
+| Patient Service             | 3006   | Servicio de gestión de datos de pacientes.                     | María García y Manuel Sánchez           |
+| Staff Service               | 3007   | Servicio de gestión de datos de personal.                      | Carlos Baquero y Aitor Rodríguez        |
+| Clinic Service              | 3003   | Servicio de gestión de información de clínicas.                | María García y Manuel Sánchez           |
+| Event Logger                | 3009   | Servicio de registro de eventos del sistema.                   | **Antonio Rodríguez y Álvaro González** [Enlace al microservicio](https://github.com/FIS2425/logger-svc)    |
+| Work Shift Service          | 3011   | Servicio de gestión de turnos laborales del personal.          | Álvaro Bernal y Adrián Romero           |
+| Appointment Service         | 3012   | Servicio de programación de citas médicas.                     | Álvaro Bernal y Adrián Romero           |
+
+## Diseño inicial
+
+![image](https://github.com/user-attachments/assets/868fcdd7-5a30-4475-9fde-0e275f1987e9)
