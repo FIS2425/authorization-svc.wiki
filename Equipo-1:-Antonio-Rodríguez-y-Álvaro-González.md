@@ -1,6 +1,10 @@
-¡Bienvenido a la wiki del microservicio **Authorization Service**! Este microservicio forma parte del proyecto CloudMedix, un sistema cloud diseñado para la gestión de consultoría médica. A continuación, encontrarás toda la información necesaria para comprender, desarrollar y mantener este microservicio.
+# Nivel de acabado
+
+# Descripción de la aplicación
 
 # Descomposición en microservicios
+
+Nuestro equipo ha sido el responsable de implementar los microservicios de **_authorization_** y **_logger_**.
 
 | Nombre del Microservicio     | Puerto | Descripción                                                     | Pareja asociada                         |
 |------------------------------|--------|-----------------------------------------------------------------|-----------------------------------------|
@@ -15,6 +19,18 @@
 | Work Shift Service          | 3011   | Servicio de gestión de turnos laborales del personal.          | Álvaro Bernal y Adrián Romero           |
 | Appointment Service         | 3012   | Servicio de programación de citas médicas.                     | Álvaro Bernal y Adrián Romero           |
 
-## Diseño inicial
-
 ![image](https://github.com/user-attachments/assets/868fcdd7-5a30-4475-9fde-0e275f1987e9)
+
+# Customer Agreement
+
+El Customer Agreement de la aplicación CloudMedix se encuentra disponible en nuestro repositorio de documentación: [Enlace al Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)
+
+# Descripción del API Rest
+
+## Authorization
+
+## Logger
+
+# Justificación de los requisitos
+
+# Análisis de los esfuerzos
