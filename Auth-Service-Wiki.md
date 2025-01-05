@@ -1,3 +1,7 @@
+¡Bienvenido a la wiki del microservicio **Auth Service**! Este microservicio forma parte del proyecto **CloudMedix**, un sistema cloud diseñado para la gestión de consultoría médica.
+
+A continuación se detalla toda la información requerida en relación al **Equipo 1**, formado por **Antonio Rodríguez** y **Álvaro González**
+
 # Nivel de acabado
 
 # Descripción de la aplicación
