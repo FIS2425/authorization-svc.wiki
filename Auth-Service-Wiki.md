@@ -108,8 +108,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)      |
 | Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/authorization-svc/wiki)         |
 | Vídeo del microservicio o app funcionando            |          |           |
-| Presentación                                         | ✅         | [Presentacion](
-https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
+| Presentación                                         | ✅         | [Presentacion](https://www.canva.com/design/DAGbb5Fw5jU/TlBWQMOB_KBxOjySXxj6xQ/edit?utm_content=DAGbb5Fw5jU&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton) |
 
 ### Hasta 7 puntos
 | Criterio                                                               | Cumplido | Evidencia |
