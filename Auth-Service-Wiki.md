@@ -98,7 +98,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Frontend común que integre los frontends de microservicios | ✅      |      [Frontend](https://github.com/FIS2425/frontend)     |
 | Pruebas de integración entre microservicios en CI/CD |       |           |
 | Uso de un API Gateway avanzado              | ✅      |     [API Gateway](https://github.com/FIS2425/api-gateway)      |
-| Sistema de comunicación asíncrona           |       |           |
+| Sistema de comunicación asíncrona           | ✅      |     E.j [Logger](https://github.com/FIS2425/logger-svc)      |
 | Mecanismo de deshacer transacciones distribuidas |      |           |
 
 ### Hasta 5 puntos
