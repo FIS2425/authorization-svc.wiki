@@ -43,6 +43,11 @@ Disponible en: [Enlace a la documentación de Authorization](https://github.com/
 
 El microservicio del logger se encarga de gestionar y almacenar todos los logs de los diferentes microservicios. Su API REST consta de los siguientes endpoints:
 
+- **`GET /logs`**: obtiene una lista las peticiones cuyos logs han sido almacenados en AWS S3, ordenadas de la más reciente a la más antigua. Requiere autenticación de administrador.
+
+- **`GET /logs/{requestId}`**: obtiene los logs almacenados en AWS S3 de un una petición específica. Requiere autenticación de administrador.
+
+
 ## Justificación de los requisitos
 
 ### Microservicio Básico
