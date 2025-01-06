@@ -57,7 +57,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | API REST: GET, POST, PUT y DELETE | ✅    | [API](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)                                             |
 | Autenticación                     | ✅    | [Código fuente](https://github.com/FIS2425/authorization-svc/tree/main/src)                      |
 | Frontend                          | ✅    | [Frontend](https://github.com/FIS2425/frontend/tree/main)                                                                                                               |
-| Desplegado y accesible            |     |                                                                                                                      |
+| Desplegado y accesible            | ✅    | A través de nuestra [custom API-Gateway](https://cloudmedix-api.duckdns.org) y Frontend                                    |
 | Versionado                        | ✅    | [API YAML](https://github.com/FIS2425/authorization-svc/blob/main/openapi.yaml)                                         |
 | Documentación de la API           | ✅    | [API](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)                                             |
 | MongoDB                           | ✅    | [Conexión](https://github.com/FIS2425/authorization-svc/blob/main/src/config/index.js)                                 |
