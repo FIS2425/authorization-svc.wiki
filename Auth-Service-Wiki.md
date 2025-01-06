@@ -1,16 +1,16 @@
 ¡Bienvenido a la wiki del microservicio **Auth Service**! Este microservicio forma parte del proyecto **CloudMedix**, un sistema cloud diseñado para la gestión de consultoría médica.
 
-A continuación se detalla toda la información requerida en relación al **Equipo 1**, formado por **Antonio Rodríguez** y **Álvaro González**
+A continuación se detalla toda la información requerida en relación al **Equipo 1**, formado por **Antonio Rodríguez** y **Álvaro González**.
 
-# Nivel de acabado
+## Nivel de acabado
 
-# Descripción de la aplicación
+## Descripción de la aplicación
 
 **CloudMedix** es una aplicación de consultoría médica diseñada para gestionar de manera eficiente los procesos relacionados con una clínica o sistema de salud mediante una arquitectura basada en microservicios. Cada microservicio tiene una funcionalidad específica, como la autenticación de usuarios, gestión de pagos, notificaciones, historial clínico, turnos laborales, y citas médicas.
 
 La aplicación permite a los usuarios realizar operaciones críticas como programar citas, gestionar datos de pacientes y personal, y procesar pagos, garantizando modularidad, escalabilidad y facilidad de mantenimiento. Además, incluye un sistema de registro de eventos para el monitoreo y auditoría de las operaciones realizadas.
 
-# Descomposición en microservicios
+## Descomposición en microservicios
 
 Nuestro equipo ha sido el responsable de implementar los microservicios de **_authorization_** y **_logger_**.
 
@@ -29,16 +29,102 @@ Nuestro equipo ha sido el responsable de implementar los microservicios de **_au
 
 ![image](https://github.com/user-attachments/assets/868fcdd7-5a30-4475-9fde-0e275f1987e9)
 
-# Customer Agreement
+## Customer Agreement
 
 El Customer Agreement de la aplicación CloudMedix se encuentra disponible en nuestro repositorio de documentación: [Enlace al Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)
 
-# Descripción del API Rest
+## Descripción del API REST
 
-## Authorization
+### Authorization
 
-## Logger
+Disponible en: [Enlace a la documentación de Authorization](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)
 
-# Justificación de los requisitos
+### Logger
 
-# Análisis de los esfuerzos
+El microservicio del logger se encarga de gestionar y almacenar todos los logs de los diferentes microservicios. Su API REST consta de los siguientes endpoints:
+
+## Justificación de los requisitos
+
+### Microservicio Básico
+
+| Criterio                          | Cumplido | Evidencia                                                                                                            |
+| --------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
+| API REST: GET, POST, PUT y DELETE | ✅    | [API](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)                                             |
+| Autenticación                     | ✅    | [Código fuente](https://github.com/FIS2425/authorization-svc/tree/main/src)                      |
+| Frontend                          | ✅      | [Frontend](https://github.com/FIS2425/frontend/tree/main)                                                                                                               |
+| Desplegado y accesible            |     |                                                                                                                      |
+| Versionado                        | ✅    | [API doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                         |
+| Documentación de la API           | ✅    | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
+| MongoDB                           | ✅    | [Conexión](https://github.com/FIS2425/appointment-svc/blob/main/src/config/index.js)                                 |
+| Validación de los datos           | ✅    | [Validación](https://github.com/FIS2425/appointment-svc/blob/main/src/utils/validation.js)                           |
+| GitFlow                           | ✅    | [Github](https://github.com/FIS2425/appointment-svc)                                                                 |
+| Github Actions                    | ✅    | [Actions](https://github.com/FIS2425/appointment-svc/actions/workflows/test.yml)                                     |
+| Docker                            | ✅    | [Imagen](https://hub.docker.com/repository/docker/cloudmedix/appointment/general)                                    |
+| Pruebas de componente             | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
+| Pruebas de integración con la BDD | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) 
+
+### Microservicio Avanzado
+
+| Característica                              | Cumplido | Evidencia                                                                                                   |
+|---------------------------------------------|----------|-------------------------------------------------------------------------------------------------------------|
+| Frontend con rutas y navegación             | ✅        |                                                                                                             |
+| Pruebas en interfaz de usuario              |          |                                                                                                             |
+| Materialized view para otros microservicios |          |                                                                                                             |
+| Cachés u optimización de acceso a datos     | ✅        |                                                                                                             |
+| Consumo de API externa                      |          |                                                                                                             |
+| Autenticación JWT                           | ✅        |                                                                                                             |
+| Circuit breaker                             |          |                                                                                                             |
+| Serverless adicional                        |          |                                                                                                             |
+| Gestión de capacidad (throttling, toggles)  |          |                                                                                                             |
+| Two-factor authentication (2FA)             | ✅        |                                                                                                             |
+| Recolección de logs con Kafka               | ✅        |                                                                                                             |
+| Almacenamiento de logs en AWS S3            | ✅        |                                                                                                             |
+
+### Aplicación Básica
+
+| Criterio                                     | Cumplido | Evidencia |
+|---------------------------------------------|----------|-----------|
+| Integración completa entre microservicios   | ✅      |           |
+
+### Aplicación Avanzada
+
+| Criterio                                     | Cumplido | Evidencia |
+|---------------------------------------------|----------|-----------|
+| Frontend común que integre los frontends de microservicios | ✅      |           |
+| Pruebas de integración entre microservicios en CI/CD |       |           |
+| Uso de un API Gateway avanzado              | ✅      |           |
+| Sistema de comunicación asíncrona           |       |           |
+| Mecanismo de deshacer transacciones distribuidas |      |           |
+
+### Hasta 5 puntos
+| Criterio                                             | Cumplido | Evidencia |
+| ---------------------------------------------------- | -------- | --------- |
+| Microservicio básico                                 | ✅    |           |
+| CA de la aplicación                                  | ✅    |           |
+| Doc de Resumen del microservicio                     | ✅    |           |
+| Vídeo del microservicio o app funcionando            |          |           |
+| Presentación                                         |          |           |
+
+### Hasta 7 puntos
+| Criterio                                                               | Cumplido | Evidencia |
+| ---------------------------------------------------------------------- | -------- | --------- |
+| Aplicación básica                                                      | ✅    |           |
+| 3 características del microservicio avanzado                           |        |          | 
+
+### Hasta 9 puntos
+| Criterio                                                    | Cumplido | Evidencia                                                                                                            |
+|-------------------------------------------------------------|----------|----------------------------------------------------------------------------------------------------------------------|
+| 20 pruebas implementadas (escenarios positivos y negativos) | ✅        |                                                                                                                      |
+| API-REST con OpenAPI                                        | ✅        |                                                                                                                      |
+| 5 características del microservicio avanzado                | ✅        |                                                                                                                      |
+| 3 características de la aplicación avanzada                 |          |                                                                                                                      |
+
+### Hasta 10 puntos
+| Criterio                 | Cumplido | Evidencia |
+| ------------------------ | -------- | --------- |
+| Feature toggles          |       |           |
+| 6 Microservicio avanzado | ✅    |           |
+| 4 Aplicación avanzada    |       |           |
+
+
+## Análisis de los esfuerzos
