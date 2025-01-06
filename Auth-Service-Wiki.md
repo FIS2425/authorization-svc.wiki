@@ -127,9 +127,12 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 ### Hasta 10 puntos
 | Criterio                 | Cumplido | Evidencia |
 | ------------------------ | -------- | --------- |
-| Feature toggles          |       |           |
+| Feature toggles          | ✅      | E.j [Creación de Staff](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L54-L75) |
 | 6 Microservicio avanzado | ✅    | [Microservicio avanzado](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-avanzado)          |
 | 4 Aplicación avanzada    | ✅        |    [Aplicación avanzada](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#aplicacion-avanzada)
 
+### Extra
+
+| Extra: Permission Toggle | ✅      | Toggle de permisos mediante [configuracion](https://github.com/FIS2425/authorization-svc/blob/8584afbb06d1f21a4b0599037f4c114fb5a6141c/populators/Role.js#L18-L89) |
 
 ## Análisis de los esfuerzos
