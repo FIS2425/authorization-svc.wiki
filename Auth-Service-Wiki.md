@@ -31,7 +31,7 @@ Nuestro equipo ha sido el responsable de implementar los microservicios de **_au
 
 ## Customer Agreement
 
-El Customer Agreement de la aplicación CloudMedix se encuentra disponible en nuestro repositorio de documentación: [Enlace al Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)
+El Customer Agreement de la aplicación CloudMedix se encuentra disponible en nuestro repositorio de documentación: [Enlace al Customer Agreement](https://github.com/FIS2425/docs/wiki)
 
 ## Descripción del API REST
 
