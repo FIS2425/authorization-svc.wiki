@@ -88,7 +88,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Gestión de capacidad (throttling, toggles)  |          |                                                                                                             |
 | Two-factor authentication (2FA)             | ✅        |     [2FA](https://github.com/FIS2425/authorization-svc/blob/main/src/controllers/userController.js) (funciones `enable2FA` y `verify2FA`)                                                                                                        |
 | Recolección de logs con Kafka               | ✅        |      [Kafka](https://github.com/FIS2425/logger-svc/blob/main/src/config/index.js)                                                                                                       |
-| Almacenamiento de logs en AWS S3            | ✅        |      [AWS S3](https://github.com/FIS2425/logger-svc/blob/main/src/config/index.js)                                                                                                       |
+| Almacenamiento de logs en AWS S3            | ✅        |      [AWS S3](https://github.com/FIS2425/logger-svc/blob/main/src/utils/uploadLogs.js)                                                                                                       |
 
 ### Aplicación Básica
 
