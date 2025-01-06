@@ -6,6 +6,10 @@ A continuación se detalla toda la información requerida en relación al **Equi
 
 # Descripción de la aplicación
 
+**CloudMedix** es una aplicación de consultoría médica diseñada para gestionar de manera eficiente los procesos relacionados con una clínica o sistema de salud mediante una arquitectura basada en microservicios. Cada microservicio tiene una funcionalidad específica, como la autenticación de usuarios, gestión de pagos, notificaciones, historial clínico, turnos laborales, y citas médicas.
+
+La aplicación permite a los usuarios realizar operaciones críticas como programar citas, gestionar datos de pacientes y personal, y procesar pagos, garantizando modularidad, escalabilidad y facilidad de mantenimiento. Además, incluye un sistema de registro de eventos para el monitoreo y auditoría de las operaciones realizadas.
+
 # Descomposición en microservicios
 
 Nuestro equipo ha sido el responsable de implementar los microservicios de **_authorization_** y **_logger_**.
