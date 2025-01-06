@@ -51,57 +51,57 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | --------------------------------- | -------- | -------------------------------------------------------------------------------------------------------------------- |
 | API REST: GET, POST, PUT y DELETE | ✅    | [API](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)                                             |
 | Autenticación                     | ✅    | [Código fuente](https://github.com/FIS2425/authorization-svc/tree/main/src)                      |
-| Frontend                          | ✅      | [Frontend](https://github.com/FIS2425/frontend/tree/main)                                                                                                               |
+| Frontend                          | ✅    | [Frontend](https://github.com/FIS2425/frontend/tree/main)                                                                                                               |
 | Desplegado y accesible            |     |                                                                                                                      |
-| Versionado                        | ✅    | [API doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                         |
-| Documentación de la API           | ✅    | [Doc](https://github.com/FIS2425/appointment-svc/blob/main/openapi.yaml)                                             |
-| MongoDB                           | ✅    | [Conexión](https://github.com/FIS2425/appointment-svc/blob/main/src/config/index.js)                                 |
-| Validación de los datos           | ✅    | [Validación](https://github.com/FIS2425/appointment-svc/blob/main/src/utils/validation.js)                           |
-| GitFlow                           | ✅    | [Github](https://github.com/FIS2425/appointment-svc)                                                                 |
-| Github Actions                    | ✅    | [Actions](https://github.com/FIS2425/appointment-svc/actions/workflows/test.yml)                                     |
-| Docker                            | ✅    | [Imagen](https://hub.docker.com/repository/docker/cloudmedix/appointment/general)                                    |
-| Pruebas de componente             | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) |
-| Pruebas de integración con la BDD | ✅    | [Pruebas](https://github.com/FIS2425/appointment-svc/blob/main/tests/unit/controllers/appointmentController.test.js) 
+| Versionado                        | ✅    | [API YAML](https://github.com/FIS2425/authorization-svc/blob/main/openapi.yaml)                                         |
+| Documentación de la API           | ✅    | [API](https://github.com/FIS2425/authorization-svc/blob/main/openapi.md)                                             |
+| MongoDB                           | ✅    | [Conexión](https://github.com/FIS2425/authorization-svc/blob/main/src/config/index.js)                                 |
+| Validación de los datos           | ✅    | [Validación con mongoose](https://github.com/FIS2425/authorization-svc/blob/main/src/schemas/User.js) [Validación con zod](https://github.com/FIS2425/authorization-svc/blob/main/src/validators/userValidator.js)                           |
+| GitFlow                           | ✅    | [GitHub](https://github.com/FIS2425/authorization-svc/tree/main)                                                                 |
+| Github Actions                    | ✅    | [Actions](https://github.com/FIS2425/authorization-svc/actions/workflows/test.yml)                                     |
+| Docker                            | ✅    | [Auth](https://hub.docker.com/r/cloudmedix/authorization) [Logger](https://hub.docker.com/r/cloudmedix/logger)                                     |
+| Pruebas de componente             | ✅    | [Pruebas](https://github.com/FIS2425/authorization-svc/blob/main/tests/unit/controllers/userController.test.js) |
+| Pruebas de integración con la BBDD | ✅    | [Pruebas](https://github.com/FIS2425/authorization-svc/blob/main/tests/integration/controllers/userController.test.js) 
 
 ### Microservicio Avanzado
 
 | Característica                              | Cumplido | Evidencia                                                                                                   |
 |---------------------------------------------|----------|-------------------------------------------------------------------------------------------------------------|
-| Frontend con rutas y navegación             | ✅        |                                                                                                             |
+| Frontend con rutas y navegación             | ✅        |    [Frontend](https://github.com/FIS2425/frontend/tree/main)                                                                                                          |
 | Pruebas en interfaz de usuario              |          |                                                                                                             |
 | Materialized view para otros microservicios |          |                                                                                                             |
-| Cachés u optimización de acceso a datos     | ✅        |                                                                                                             |
+| Cachés u optimización de acceso a datos     | ✅        |     [Almacenar tokens en Redis](https://github.com/FIS2425/authorization-svc/blob/main/src/utils/generateTokens.js)                                                                                                        |
 | Consumo de API externa                      |          |                                                                                                             |
-| Autenticación JWT                           | ✅        |                                                                                                             |
+| Autenticación JWT                           | ✅        |     [Generar JWT](https://github.com/FIS2425/authorization-svc/blob/main/src/utils/generateTokens.js)                                                                                                        |
 | Circuit breaker                             |          |                                                                                                             |
 | Serverless adicional                        |          |                                                                                                             |
 | Gestión de capacidad (throttling, toggles)  |          |                                                                                                             |
-| Two-factor authentication (2FA)             | ✅        |                                                                                                             |
-| Recolección de logs con Kafka               | ✅        |                                                                                                             |
-| Almacenamiento de logs en AWS S3            | ✅        |                                                                                                             |
+| Two-factor authentication (2FA)             | ✅        |     [2FA](https://github.com/FIS2425/authorization-svc/blob/main/src/controllers/userController.js) (funciones `enable2FA` y `verify2FA`)                                                                                                        |
+| Recolección de logs con Kafka               | ✅        |      [Kafka](https://github.com/FIS2425/logger-svc/blob/main/src/config/index.js)                                                                                                       |
+| Almacenamiento de logs en AWS S3            | ✅        |      [AWS S3](https://github.com/FIS2425/logger-svc/blob/main/src/config/index.js)                                                                                                       |
 
 ### Aplicación Básica
 
 | Criterio                                     | Cumplido | Evidencia |
 |---------------------------------------------|----------|-----------|
-| Integración completa entre microservicios   | ✅      |           |
+| Integración completa entre microservicios   | ✅      |    [Microservicios](https://github.com/FIS2425)       |
 
 ### Aplicación Avanzada
 
 | Criterio                                     | Cumplido | Evidencia |
 |---------------------------------------------|----------|-----------|
-| Frontend común que integre los frontends de microservicios | ✅      |           |
+| Frontend común que integre los frontends de microservicios | ✅      |      [Frontend](https://github.com/FIS2425/frontend)     |
 | Pruebas de integración entre microservicios en CI/CD |       |           |
-| Uso de un API Gateway avanzado              | ✅      |           |
+| Uso de un API Gateway avanzado              | ✅      |     [API Gateway](https://github.com/FIS2425/api-gateway)      |
 | Sistema de comunicación asíncrona           |       |           |
 | Mecanismo de deshacer transacciones distribuidas |      |           |
 
 ### Hasta 5 puntos
 | Criterio                                             | Cumplido | Evidencia |
 | ---------------------------------------------------- | -------- | --------- |
-| Microservicio básico                                 | ✅    |           |
-| CA de la aplicación                                  | ✅    |           |
-| Doc de Resumen del microservicio                     | ✅    |           |
+| Microservicio básico                                 | ✅    |  [Microservicio Básico](https://github.com/FIS2425/docs/tree/main/basic-microservice)         |
+| CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)      |
+| Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/authorization-svc/wiki)         |
 | Vídeo del microservicio o app funcionando            |          |           |
 | Presentación                                         |          |           |
 
@@ -109,13 +109,13 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Criterio                                                               | Cumplido | Evidencia |
 | ---------------------------------------------------------------------- | -------- | --------- |
 | Aplicación básica                                                      | ✅    |           |
-| 3 características del microservicio avanzado                           |        |          | 
+| 3 características del microservicio avanzado                           | ✅    |           | 
 
 ### Hasta 9 puntos
 | Criterio                                                    | Cumplido | Evidencia                                                                                                            |
 |-------------------------------------------------------------|----------|----------------------------------------------------------------------------------------------------------------------|
-| 20 pruebas implementadas (escenarios positivos y negativos) | ✅        |                                                                                                                      |
-| API-REST con OpenAPI                                        | ✅        |                                                                                                                      |
+| 20 pruebas implementadas (escenarios positivos y negativos) | ✅        |    [Tests](https://github.com/FIS2425/authorization-svc/tree/main/tests)                                                                                                                  |
+| API-REST con OpenAPI                                        | ✅        |    [API YAML](https://github.com/FIS2425/authorization-svc/blob/main/openapi.yaml)                                                                                                                  |
 | 5 características del microservicio avanzado                | ✅        |                                                                                                                      |
 | 3 características de la aplicación avanzada                 |          |                                                                                                                      |
 
