@@ -99,7 +99,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Pruebas de integración entre microservicios en CI/CD |       |           |
 | Uso de un API Gateway avanzado              | ✅      |     [API Gateway](https://github.com/FIS2425/api-gateway)      |
 | Sistema de comunicación asíncrona           | ✅      |     E.j [Logger](https://github.com/FIS2425/logger-svc)      |
-| Mecanismo de deshacer transacciones distribuidas |      |           |
+| Mecanismo de deshacer transacciones distribuidas | ✅     |     E.j [Creacion de staff con usuario](https://github.com/FIS2425/staff-svc/blob/77b3671996d7593d9038ae06bb3cae17e52e078c/src/controllers/doctorController.js#L76-L117)        |
 
 ### Hasta 5 puntos
 | Criterio                                             | Cumplido | Evidencia |
