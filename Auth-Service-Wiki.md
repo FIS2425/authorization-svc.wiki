@@ -4,6 +4,11 @@ A continuación se detalla toda la información requerida en relación al **Equi
 
 ## Nivel de acabado
 
+| Categoria | Nivel de Acabado |    1-10   |
+| --------- | ---------------- | --------- |
+| Microservicio Individual (Auth + Logger) | Avanzado | 10 |
+| Aplicación Completa | Avanzado | 10 |
+
 ## Descripción de la aplicación
 
 **CloudMedix** es una aplicación de consultoría médica diseñada para gestionar de manera eficiente los procesos relacionados con una clínica o sistema de salud mediante una arquitectura basada en microservicios. Cada microservicio tiene una funcionalidad específica, como la autenticación de usuarios, gestión de pagos, notificaciones, historial clínico, turnos laborales, y citas médicas.
