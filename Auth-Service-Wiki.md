@@ -99,7 +99,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 ### Hasta 5 puntos
 | Criterio                                             | Cumplido | Evidencia |
 | ---------------------------------------------------- | -------- | --------- |
-| Microservicio básico                                 | ✅    |  [Microservicio Básico](https://github.com/FIS2425/docs/tree/main/basic-microservice)         |
+| Microservicio básico                                 | ✅    |  [Microservicio básico](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-básico)         |
 | CA de la aplicación                                  | ✅    | [Customer Agreement](https://github.com/FIS2425/docs/tree/main/agreement)      |
 | Doc de Resumen del microservicio                     | ✅    | [Wiki](https://github.com/FIS2425/authorization-svc/wiki)         |
 | Vídeo del microservicio o app funcionando            |          |           |
@@ -108,7 +108,7 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 ### Hasta 7 puntos
 | Criterio                                                               | Cumplido | Evidencia |
 | ---------------------------------------------------------------------- | -------- | --------- |
-| Aplicación básica                                                      | ✅    |           |
+| Aplicación básica                                                      | ✅    |   [Aplicación básica](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#aplicación-básica)        |
 | 3 características del microservicio avanzado                           | ✅    |           | 
 
 ### Hasta 9 puntos
