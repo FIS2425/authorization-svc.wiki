@@ -109,21 +109,21 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 | Criterio                                                               | Cumplido | Evidencia |
 | ---------------------------------------------------------------------- | -------- | --------- |
 | Aplicación básica                                                      | ✅    |   [Aplicación básica](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#aplicación-básica)        |
-| 3 características del microservicio avanzado                           | ✅    |           | 
+| 3 características del microservicio avanzado                           | ✅    |   [Microservicio avanzado](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-avanzado)        | 
 
 ### Hasta 9 puntos
 | Criterio                                                    | Cumplido | Evidencia                                                                                                            |
 |-------------------------------------------------------------|----------|----------------------------------------------------------------------------------------------------------------------|
 | 20 pruebas implementadas (escenarios positivos y negativos) | ✅        |    [Tests](https://github.com/FIS2425/authorization-svc/tree/main/tests)                                                                                                                  |
 | API-REST con OpenAPI                                        | ✅        |    [API YAML](https://github.com/FIS2425/authorization-svc/blob/main/openapi.yaml)                                                                                                                  |
-| 5 características del microservicio avanzado                | ✅        |                                                                                                                      |
+| 5 características del microservicio avanzado                | ✅        |    [Microservicio avanzado](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-avanzado)                                                                                                                  |
 | 3 características de la aplicación avanzada                 |          |                                                                                                                      |
 
 ### Hasta 10 puntos
 | Criterio                 | Cumplido | Evidencia |
 | ------------------------ | -------- | --------- |
 | Feature toggles          |       |           |
-| 6 Microservicio avanzado | ✅    |           |
+| 6 Microservicio avanzado | ✅    | [Microservicio avanzado](https://github.com/FIS2425/authorization-svc/wiki/Auth-Service-Wiki#microservicio-avanzado)          |
 | 4 Aplicación avanzada    |       |           |
 
 
