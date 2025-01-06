@@ -133,6 +133,8 @@ El microservicio del logger se encarga de gestionar y almacenar todos los logs d
 
 ### Extra
 
+| Criterio                 | Cumplido | Evidencia |
+| ------------------------ | -------- | --------- |
 | Extra: Permission Toggle | ✅      | Toggle de permisos mediante [configuracion](https://github.com/FIS2425/authorization-svc/blob/8584afbb06d1f21a4b0599037f4c114fb5a6141c/populators/Role.js#L18-L89) |
 
 ## Análisis de los esfuerzos
